@@ -5,3 +5,5 @@ def greet(name="guest",place="place"):
 
 def add(a,b,c):
     return a+b+c
+
+x=20
